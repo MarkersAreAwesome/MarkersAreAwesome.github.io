@@ -1,0 +1,38 @@
+body, h1, h2, h3, p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;      
+}
+
+body {
+  min-height: 100vh;       
+  display: flex;            
+  flex-direction: column;   
+  background-color: #10091c;
+  color: #ffffff;
+  font-family: "Bpmf Huninn", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.big {
+  font-size: 70px
+}
+
+.center {
+  flex: 1;                
+  align-content: center;  
+  text-align: center;     
+}
+
+.subtext {
+  font-size: 0.6rem;   
+  color: #9ca3af;      
+  margin-top: 0.35rem;  
+}
